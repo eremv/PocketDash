@@ -1,0 +1,12 @@
+{
+  "city": "Київ",
+  "address": "",
+  "weather_minutes": 60,
+  "latitude": 50.4501,
+  "longitude": 30.5234,
+  "yasno_group": "1.1",
+  "yasno_region_id": 25,
+  "yasno_dso_id": 902,
+  "alerts_region": "м. Київ",
+  "ca_bundle": "cacert.pem"
+}
